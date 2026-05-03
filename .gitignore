@@ -52,7 +52,6 @@ dist/
 nbdist/
 .nb-gradle/
 
-
 # OS files
 Thumbs.db
 
